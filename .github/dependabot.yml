@@ -65,3 +65,9 @@ updates:
       time: "06:00"
       timezone: "Europe/Stockholm"
     open-pull-requests-limit: 3
+    ignore:
+      # osixia/openldap 2.x is a different image, not an upgrade of 1.5.0: the
+      # lab's environment variables, bootstrap LDIF path and --copy-service
+      # flag are all 1.x.
+      - dependency-name: "osixia/openldap"
+        versions: [">= 2.0.0"]

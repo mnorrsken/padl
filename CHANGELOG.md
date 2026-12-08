@@ -2,6 +2,15 @@
 
 All notable changes to PADL.
 
+## [0.8.3] - 2026-12-08
+
+### Changed
+- Indirect dependency `golang.org/x/crypto` updated from 0.59.0 to 0.60.0.
+- Dependabot no longer proposes `osixia/openldap` 2.x for the lab; it is a
+  different image and the lab configuration is written for 1.x.
+- `govulncheck` and a Trivy scan of the source found no known
+  vulnerabilities.
+
 ## [0.8.2] - 2026-11-21
 
 ### Changed
