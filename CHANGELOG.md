@@ -2,6 +2,16 @@
 
 All notable changes to PADL.
 
+## [0.8.4] - 2026-12-24
+
+### Changed
+- `zalando/go-keyring` updated from 0.2.8 to 0.2.9.
+- `govulncheck` found no known vulnerabilities.
+
+### Fixed
+- Windows: a password saved in the keychain as UTF-16 by another tool, such as
+  `cmdkey` or Credential Manager, is now read correctly.
+
 ## [0.8.3] - 2026-12-08
 
 ### Changed
